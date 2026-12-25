@@ -1,0 +1,1 @@
+# migration is the process of applying database structure changes described by the django models
