@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Query Comparison</title>
+</head>
+<body>
+
+    <h1>{{ mode }} Query Comparison</h1>
+
+    <p>Documents processed: {{ documents|length }}</p>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Category</th>
+            <th>Tags</th>
+        </tr>
+
+        {% for document in documents %}
+        <tr>
+            <td>{{ document.title }}</td>
+            <td>{{ document.author }}</td>
+            <td>{{ document.category }}</td>
+            <td>{{ document.tags|join:", " }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>
